@@ -1,0 +1,1133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta property="og:url" content="https://digitalp2p.co/learn.html" />
+    <meta property="og:title" content="Learn - DigitalP2P" />
+    <meta property="og:image" content="https://digitalp2p.co/img/logo.png" />
+    <meta property="og:description" content="Learn how to trade USDT, USDC, and BTC peer-to-peer on Telegram without KYC" />
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:site" content="@Digital_P2P">
+    <meta name="twitter:creator" content="@Digital_P2P">
+    <meta name="twitter:title" content="Learn - DigitalP2P" />
+    <meta name="twitter:description" content="Learn how to trade USDT, USDC, and BTC peer-to-peer on Telegram without KYC" />
+    <meta name="twitter:image" content="https://digitalp2p.co/img/logo.png" />
+    <link rel="stylesheet" href="./normalize.css">
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="icon" href="./img/favicon.ico" type="image/ico">
+    <script src="https://kit.fontawesome.com/38c07037bc.js" crossorigin="anonymous"></script>
+    <title>Learn - @Digital_P2P</title>
+    <style>
+      .learn-page {
+        margin-top: 40px;
+        margin-bottom: 80px;
+      }
+
+      .learn-page h1 {
+        font-size: 2.5em;
+        margin-bottom: 10px;
+      }
+
+      .learn-page h2 {
+        font-size: 2em;
+        margin-top: 0;
+        margin-bottom: 16px;
+      }
+
+      .learn-page h3 {
+        color: var(--color-text-menu);
+        font-size: 1.3em;
+        margin-top: 24px;
+        margin-bottom: 12px;
+      }
+
+      .learn-page h4 {
+        color: #faf6f6;
+        font-size: 1.1em;
+        margin-top: 18px;
+        margin-bottom: 8px;
+      }
+
+      .learn-page p {
+        line-height: 1.7;
+        margin-bottom: 14px;
+      }
+
+      .learn-page ul, .learn-page ol {
+        padding-left: 24px;
+        margin-bottom: 16px;
+      }
+
+      .learn-page li {
+        line-height: 1.7;
+        margin-bottom: 6px;
+      }
+
+      .learn-nav {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 20px;
+        padding: 20px 24px;
+        background-color: rgb(20, 21, 21);
+        border-radius: 10px;
+        margin-bottom: 50px;
+        border-left: 3px solid var(--color-text-menu);
+      }
+
+      .learn-nav a {
+        color: var(--color-text-menu);
+        text-decoration: none;
+        font-weight: 600;
+        font-size: 0.95em;
+        padding: 4px 0;
+        transition: opacity 0.2s;
+      }
+
+      .learn-nav a:hover {
+        opacity: 0.75;
+      }
+
+      .learn-section {
+        padding-top: 30px;
+        margin-bottom: 50px;
+      }
+
+      .learn-section:first-of-type {
+        padding-top: 0;
+      }
+
+      .learn-steps {
+        counter-reset: step-counter;
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .learn-steps li {
+        counter-increment: step-counter;
+        position: relative;
+        padding-left: 50px;
+        margin-bottom: 18px;
+        line-height: 1.7;
+      }
+
+      .learn-steps li::before {
+        content: counter(step-counter);
+        position: absolute;
+        left: 0;
+        top: 0;
+        width: 32px;
+        height: 32px;
+        background-color: var(--color-text-menu);
+        color: rgb(30, 31, 31);
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        font-size: 0.85em;
+      }
+
+      .learn-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 16px 0 24px;
+        font-size: 0.95em;
+      }
+
+      .learn-table th {
+        background-color: rgba(247, 151, 10, 0.15);
+        color: var(--color-text-menu);
+        text-align: left;
+        padding: 12px 16px;
+        border-bottom: 2px solid var(--color-text-menu);
+      }
+
+      .learn-table td {
+        padding: 10px 16px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      .learn-table tr:hover td {
+        background-color: rgba(255, 255, 255, 0.03);
+      }
+
+      .learn-table code {
+        color: var(--color-text-menu);
+        background-color: rgba(247, 151, 10, 0.1);
+        padding: 2px 6px;
+        border-radius: 4px;
+        font-size: 0.9em;
+      }
+
+      .learn-accordion {
+        margin: 16px 0 24px;
+      }
+
+      .learn-accordion details {
+        background-color: rgb(20, 21, 21);
+        border-radius: 8px;
+        margin-bottom: 8px;
+        border: 1px solid rgba(255, 255, 255, 0.08);
+        transition: border-color 0.2s;
+      }
+
+      .learn-accordion details[open] {
+        border-color: var(--color-text-menu);
+      }
+
+      .learn-accordion summary {
+        padding: 14px 20px;
+        cursor: pointer;
+        font-weight: 600;
+        color: var(--color-text-menu);
+        list-style: none;
+        display: flex;
+        align-items: center;
+        gap: 12px;
+      }
+
+      .learn-accordion summary::-webkit-details-marker {
+        display: none;
+      }
+
+      .learn-accordion summary::before {
+        content: "+";
+        font-size: 1.3em;
+        font-weight: 700;
+        color: var(--color-text-menu);
+        flex-shrink: 0;
+        width: 20px;
+        text-align: center;
+        transition: transform 0.2s;
+      }
+
+      .learn-accordion details[open] summary::before {
+        content: "-";
+      }
+
+      .learn-accordion .accordion-content {
+        padding: 0 20px 16px 52px;
+        line-height: 1.7;
+      }
+
+      .learn-accordion .accordion-content p {
+        margin-bottom: 10px;
+      }
+
+      .learn-comparison {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+        margin: 20px 0 30px;
+      }
+
+      .learn-comparison-box {
+        background-color: rgb(20, 21, 21);
+        border-radius: 10px;
+        padding: 24px;
+        border-top: 3px solid var(--color-text-menu);
+      }
+
+      .learn-comparison-box h4 {
+        color: var(--color-text-menu);
+        margin-top: 0;
+        margin-bottom: 12px;
+        font-size: 1.15em;
+      }
+
+      .learn-warning {
+        background-color: rgba(247, 151, 10, 0.08);
+        border-left: 4px solid var(--color-text-menu);
+        border-radius: 0 8px 8px 0;
+        padding: 16px 20px;
+        margin: 20px 0;
+      }
+
+      .learn-warning strong {
+        color: var(--color-text-menu);
+      }
+
+      .learn-svg-container {
+        width: 100%;
+        max-width: 700px;
+        margin: 24px auto;
+        display: block;
+      }
+
+      .learn-svg-container svg {
+        width: 100%;
+        height: auto;
+      }
+
+      .learn-back-top {
+        display: inline-block;
+        color: var(--color-text-menu);
+        text-decoration: none;
+        font-size: 0.85em;
+        margin-top: 10px;
+        font-weight: 600;
+      }
+
+      .learn-back-top:hover {
+        opacity: 0.75;
+      }
+
+      .learn-divider {
+        border: none;
+        border-top: 1px solid rgba(255, 255, 255, 0.1);
+        margin: 40px 0;
+      }
+
+      .learn-tag {
+        display: inline-block;
+        background-color: rgba(247, 151, 10, 0.15);
+        color: var(--color-text-menu);
+        padding: 2px 10px;
+        border-radius: 12px;
+        font-size: 0.8em;
+        font-weight: 600;
+        margin-right: 6px;
+      }
+
+      .learn-checklist {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .learn-checklist li {
+        padding-left: 28px;
+        position: relative;
+        margin-bottom: 10px;
+      }
+
+      .learn-checklist li::before {
+        content: "\f058";
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        position: absolute;
+        left: 0;
+        color: #22c55e;
+      }
+
+      .learn-danger-list {
+        list-style: none;
+        padding-left: 0;
+      }
+
+      .learn-danger-list li {
+        padding-left: 28px;
+        position: relative;
+        margin-bottom: 10px;
+      }
+
+      .learn-danger-list li::before {
+        content: "\f071";
+        font-family: "Font Awesome 6 Free";
+        font-weight: 900;
+        position: absolute;
+        left: 0;
+        color: #ef4444;
+      }
+
+      .learn-faq-table {
+        width: 100%;
+        border-collapse: collapse;
+        margin: 12px 0 20px;
+      }
+
+      .learn-faq-table th {
+        background-color: rgba(247, 151, 10, 0.15);
+        color: var(--color-text-menu);
+        text-align: left;
+        padding: 10px 14px;
+      }
+
+      .learn-faq-table td {
+        padding: 10px 14px;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+      }
+
+      @media screen and (max-width: 1000px) {
+        .learn-page h1 {
+          font-size: 2em;
+        }
+        .learn-page h2 {
+          font-size: 1.7em;
+        }
+      }
+
+      @media screen and (max-width: 850px) {
+        .learn-comparison {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      @media screen and (max-width: 520px) {
+        .learn-nav {
+          flex-direction: column;
+          gap: 6px;
+        }
+        .learn-page h1 {
+          font-size: 1.7em;
+        }
+        .learn-page h2 {
+          font-size: 1.4em;
+        }
+        .learn-table {
+          font-size: 0.85em;
+        }
+        .learn-table th, .learn-table td {
+          padding: 8px 10px;
+        }
+        .learn-steps li {
+          padding-left: 42px;
+        }
+        .learn-steps li::before {
+          width: 28px;
+          height: 28px;
+          font-size: 0.8em;
+        }
+      }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+          <div class="logo">
+            <a href="./index.html"><img src="./img/logo.png" alt="DigitalP2P logo" class="logo"></a>
+          </div>
+
+          <nav class="nav">
+            <ul class='nav_menu'>
+              <li class='nav_item'><a href="./learn.html" class="nav_link">Learn</a></li>
+              <li class='nav_item'><a target="_blank" href="https://t.me/digitalp2porders" class="nav_link">Trade</a></li>
+              <li class='nav_item'><a target="_blank" href="https://t.me/DigitalP2PChat" class="nav_link">Chat</a></li>
+              <li class='nav_item'><a target="_blank" href="https://github.com/DigitalP2PBot" class="nav_link">Github</a></li>
+            </ul>
+          </nav>
+
+          <a href="https://x.com/Digital_P2P" target="_blank" rel="noopener noreferrer">
+            <i class="fa-brands fa-twitter icon-menu"></i>
+          </a>
+
+          <div class="lang_box">
+            <a class="lang_link" href="./learn.es.html">
+              ES
+            </a>
+          </div>
+        </header>
+
+        <main class="learn-page">
+          <h1>Learn DigitalP2P</h1>
+          <p>Everything you need to know about trading cryptocurrencies peer-to-peer on Telegram, without KYC.</p>
+
+          <nav class="learn-nav" aria-label="Page sections">
+            <a href="#overview">Overview</a>
+            <a href="#lightning">Lightning Network</a>
+            <a href="#altcoins">USDT/USDC Trading</a>
+            <a href="#faq">FAQ</a>
+            <a href="#commands">Bot Commands</a>
+            <a href="#safety">Safe Trades</a>
+            <a href="#contribute">Contribute</a>
+          </nav>
+
+          <!-- OVERVIEW -->
+          <section id="overview" class="learn-section">
+            <h2>What is DigitalP2P?</h2>
+            <p>DigitalP2P is a peer-to-peer cryptocurrency exchange that operates through a Telegram bot (<a href="https://t.me/DigitalP2PBot" class="resource_link" target="_blank" rel="noopener noreferrer">@DigitalP2PBot</a>). It allows you to buy and sell cryptocurrencies directly with other people using your local currency, all without requiring KYC verification.</p>
+
+            <p>The platform supports two trading protocols:</p>
+
+            <div class="learn-comparison">
+              <div class="learn-comparison-box">
+                <h4>Lightning Network</h4>
+                <p>Trade Bitcoin (sats) using the Lightning Network. Escrow is handled through hold invoices, providing fast and low-cost transactions.</p>
+                <span class="learn-tag">BTC</span>
+                <span class="learn-tag">Instant</span>
+                <span class="learn-tag">Low fees</span>
+              </div>
+              <div class="learn-comparison-box">
+                <h4>Altcoins (USDT/USDC)</h4>
+                <p>Trade stablecoins across multiple blockchain networks. Escrow is handled through a smart contract (DigitalP2P.sol), with transactions managed via the Mini App.</p>
+                <span class="learn-tag">USDT</span>
+                <span class="learn-tag">USDC</span>
+                <span class="learn-tag">Multi-chain</span>
+              </div>
+            </div>
+
+            <p>Both protocols share the same Telegram bot interface. You choose which protocol to use when creating an order. The bot guides you through each step with an interactive wizard.</p>
+
+            <div class="learn-warning">
+              <strong>No KYC required.</strong> DigitalP2P never asks for personal data. Your identity stays private throughout the entire trading process.
+            </div>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+          <hr class="learn-divider">
+
+          <!-- LIGHTNING -->
+          <section id="lightning" class="learn-section">
+            <h2>Lightning Network Trading</h2>
+            <p>Lightning Network trading on DigitalP2P uses hold invoices as an escrow mechanism. When a seller commits to a trade, they pay a hold invoice. The funds are held (not settled) until the trade completes. If the trade is canceled or disputed, the hold invoice can be refunded to the seller.</p>
+
+            <h3>How Sell Orders Work</h3>
+            <p>When you want to sell sats for fiat currency:</p>
+            <ol class="learn-steps">
+              <li>Create a sell order using the <code>/sell</code> command. The bot wizard asks for the amount, currency, payment method, and premium.</li>
+              <li>Your order is published to the orders channel. A buyer sees it and takes the order.</li>
+              <li>The buyer submits a Lightning invoice using <code>/addinvoice</code> where they want to receive the sats.</li>
+              <li>You (the seller) receive a hold invoice to pay. This acts as escrow. Pay the hold invoice from your Lightning wallet. The funds are held but not yet settled.</li>
+              <li>The buyer sends fiat payment using the agreed payment method and confirms with <code>/fiatsent</code>.</li>
+              <li>Once you receive the fiat, release the sats using <code>/release</code>. The held funds settle and the buyer receives the sats at the invoice they provided.</li>
+            </ol>
+
+            <div class="learn-svg-container">
+              <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" aria-label="Lightning sell order flow diagram">
+                <rect width="700" height="420" rx="12" fill="rgb(20, 21, 21)"/>
+                <text x="350" y="32" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="16" font-weight="700">SELL ORDER FLOW (Lightning)</text>
+                <!-- Step boxes -->
+                <rect x="20" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="95" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">1. Seller creates</text>
+                <text x="95" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">order with /sell</text>
+
+                <line x1="170" y1="80" x2="195" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+
+                <rect x="195" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">2. Order published</text>
+                <text x="270" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">Buyer takes it</text>
+
+                <line x1="345" y1="80" x2="370" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+
+                <rect x="370" y="55" width="155" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="447" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">3. Buyer submits</text>
+                <text x="447" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">invoice /addinvoice</text>
+
+                <line x1="525" y1="105" x2="525" y2="140" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+
+                <rect x="370" y="140" width="155" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="447" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">4. Seller pays</text>
+                <text x="447" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">hold invoice (escrow)</text>
+
+                <line x1="370" y1="165" x2="345" y2="165" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+
+                <rect x="195" y="140" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">5. Buyer sends fiat</text>
+                <text x="270" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">confirms /fiatsent</text>
+
+                <line x1="195" y1="165" x2="170" y2="165" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+
+                <rect x="20" y="140" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="95" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">6. Seller releases</text>
+                <text x="95" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">with /release</text>
+
+                <line x1="95" y1="190" x2="95" y2="220" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+
+                <rect x="20" y="220" width="505" height="40" rx="8" fill="rgba(247,151,10,0.12)" stroke="#f7970a" stroke-width="1"/>
+                <text x="272" y="245" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="12" font-weight="700">Sats delivered to buyer's Lightning invoice. Trade complete.</text>
+
+                <!-- Legend -->
+                <rect x="20" y="290" width="12" height="12" rx="2" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="40" y="301" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">= Action step</text>
+                <line x1="130" y1="296" x2="160" y2="296" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange)"/>
+                <text x="168" y="301" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">= Next step</text>
+
+                <defs>
+                  <marker id="arrowOrange" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                    <path d="M0,0 L8,4 L0,8 Z" fill="#f7970a"/>
+                  </marker>
+                </defs>
+              </svg>
+            </div>
+
+            <h3>How Buy Orders Work</h3>
+            <p>When you want to buy sats with fiat currency:</p>
+            <ol class="learn-steps">
+              <li>Create a buy order using the <code>/buy</code> command. The bot wizard asks for the amount, currency, payment method, and premium.</li>
+              <li>Your order is published to the orders channel. A seller sees it and takes the order.</li>
+              <li>The seller immediately pays a hold invoice (escrow). The sats are now locked.</li>
+              <li>You (the buyer) submit a Lightning invoice using <code>/addinvoice</code> where you want to receive the sats.</li>
+              <li>You send fiat payment using the agreed method and confirm with <code>/fiatsent</code>.</li>
+              <li>The seller verifies they received the fiat and releases the sats with <code>/release</code>. You receive the sats at your invoice.</li>
+            </ol>
+
+            <div class="learn-svg-container">
+              <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" aria-label="Lightning buy order flow diagram">
+                <rect width="700" height="420" rx="12" fill="rgb(20, 21, 21)"/>
+                <text x="350" y="32" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="16" font-weight="700">BUY ORDER FLOW (Lightning)</text>
+
+                <rect x="20" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="95" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">1. Buyer creates</text>
+                <text x="95" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">order with /buy</text>
+
+                <line x1="170" y1="80" x2="195" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange2)"/>
+
+                <rect x="195" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">2. Order published</text>
+                <text x="270" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">Seller takes it</text>
+
+                <line x1="345" y1="80" x2="370" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange2)"/>
+
+                <rect x="370" y="55" width="155" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="447" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">3. Seller pays</text>
+                <text x="447" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">hold invoice (escrow)</text>
+
+                <line x1="525" y1="105" x2="525" y2="140" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange2)"/>
+
+                <rect x="370" y="140" width="155" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="447" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">4. Buyer submits</text>
+                <text x="447" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">invoice /addinvoice</text>
+
+                <line x1="370" y1="165" x2="345" y2="165" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange2)"/>
+
+                <rect x="195" y="140" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">5. Buyer sends fiat</text>
+                <text x="270" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">confirms /fiatsent</text>
+
+                <line x1="195" y1="165" x2="170" y2="165" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange2)"/>
+
+                <rect x="20" y="140" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="95" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">6. Seller releases</text>
+                <text x="95" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">with /release</text>
+
+                <line x1="95" y1="190" x2="95" y2="220" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange2)"/>
+
+                <rect x="20" y="220" width="505" height="40" rx="8" fill="rgba(247,151,10,0.12)" stroke="#f7970a" stroke-width="1"/>
+                <text x="272" y="245" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="12" font-weight="700">Sats delivered to buyer's Lightning invoice. Trade complete.</text>
+
+                <defs>
+                  <marker id="arrowOrange2" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                    <path d="M0,0 L8,4 L0,8 Z" fill="#f7970a"/>
+                  </marker>
+                </defs>
+              </svg>
+            </div>
+
+            <h3>Canceling Orders</h3>
+            <p>There are two types of cancellations in Lightning trading:</p>
+
+            <h4>Immediate Cancel</h4>
+            <p>If no hold invoice has been paid yet (funds are not locked), either party can cancel the order immediately using <code>/cancel</code>. No approval from the other party is needed.</p>
+
+            <h4>Cooperative Cancel</h4>
+            <p>If the hold invoice has already been paid (funds are locked in escrow), both parties must agree to cancel. One party initiates the cancel with <code>/cancel</code>, and the other party must confirm. If both agree, the hold invoice is refunded to the seller and the order is closed.</p>
+
+            <div class="learn-warning">
+              <strong>Important:</strong> The hold invoice has a 46-hour expiration window. If the trade is not completed or canceled within this period, the hold invoice expires and funds are returned to the seller automatically.
+            </div>
+
+            <h3>Disputes</h3>
+            <p>If something goes wrong during a trade, either party can open a dispute:</p>
+            <ol class="learn-steps">
+              <li>Either the buyer or seller runs <code>/dispute</code> on the active order.</li>
+              <li>An admin (dispute resolver) is assigned to the case.</li>
+              <li>Both parties receive a unique 3-digit token (a number between 100 and 999). This token is used to verify identity with the admin.</li>
+              <li>The admin communicates with both parties, reviews evidence, and makes a decision.</li>
+              <li>The admin resolves the dispute by either settling (delivering the sats to the buyer) or refunding (returning sats to the seller).</li>
+            </ol>
+
+            <h3>Compatible Wallets</h3>
+            <p>Any Lightning wallet that supports BOLT11 invoices works with DigitalP2P. Recommended wallets:</p>
+            <ul>
+              <li><strong>Phoenix</strong> - Non-custodial, excellent UX, automatic channel management</li>
+              <li><strong>Zeus</strong> - Non-custodial, connects to your own node or uses built-in node</li>
+              <li><strong>Muun</strong> - User-friendly, supports on-chain and Lightning</li>
+              <li><strong>Wallet of Satoshi</strong> - Custodial, simple to use for beginners</li>
+            </ul>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+          <hr class="learn-divider">
+
+          <!-- ALTCOINS -->
+          <section id="altcoins" class="learn-section">
+            <h2>USDT/USDC Trading</h2>
+            <p>For stablecoin trading, DigitalP2P uses a smart contract (DigitalP2P.sol) deployed on multiple blockchain networks as the escrow mechanism. The seller deposits tokens into the smart contract, and they are released to the buyer once the trade is confirmed. On-chain transactions are handled through the DigitalP2P Mini App, a web interface that connects to your wallet.</p>
+
+            <h3>How Sell Orders Work</h3>
+            <p>When you want to sell USDT or USDC for fiat currency:</p>
+            <ol class="learn-steps">
+              <li>Create a sell order using the <code>/sell</code> command. The bot wizard asks for the token, amount, currency, network, payment method, and premium.</li>
+              <li>Your order is published to the orders channel. A buyer takes the order.</li>
+              <li>The bot sends you a link to the Mini App. You connect your wallet (MetaMask, TronLink, or WalletConnect-compatible) and approve the token transfer, then call <code>processOrder</code> on the smart contract. This deposits your tokens into escrow.</li>
+              <li>The buyer sends fiat payment using the agreed method and confirms with <code>/fiatsent</code>.</li>
+              <li>Once you receive the fiat, you release the tokens with <code>/release</code>. The smart contract calls <code>releaseOrder</code> and the buyer receives the tokens at their wallet address.</li>
+            </ol>
+
+            <div class="learn-svg-container">
+              <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" aria-label="Altcoins sell order flow diagram">
+                <rect width="700" height="420" rx="12" fill="rgb(20, 21, 21)"/>
+                <text x="350" y="32" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="16" font-weight="700">SELL ORDER FLOW (USDT/USDC)</text>
+
+                <rect x="20" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="95" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">1. Seller creates</text>
+                <text x="95" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">order with /sell</text>
+
+                <line x1="170" y1="80" x2="195" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange3)"/>
+
+                <rect x="195" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">2. Order published</text>
+                <text x="270" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">Buyer takes it</text>
+
+                <line x1="345" y1="80" x2="370" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange3)"/>
+
+                <rect x="370" y="55" width="160" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="450" y="72" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">3. Seller deposits</text>
+                <text x="450" y="88" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">tokens via Mini App</text>
+                <text x="450" y="101" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="10">(approve + processOrder)</text>
+
+                <line x1="530" y1="105" x2="530" y2="140" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange3)"/>
+
+                <rect x="370" y="140" width="160" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="450" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">4. Buyer sends fiat</text>
+                <text x="450" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">confirms /fiatsent</text>
+
+                <line x1="370" y1="165" x2="345" y2="165" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange3)"/>
+
+                <rect x="195" y="140" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">5. Seller releases</text>
+                <text x="270" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">with /release</text>
+
+                <line x1="270" y1="190" x2="270" y2="220" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange3)"/>
+
+                <rect x="95" y="220" width="505" height="40" rx="8" fill="rgba(247,151,10,0.12)" stroke="#f7970a" stroke-width="1"/>
+                <text x="347" y="245" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="12" font-weight="700">Smart contract sends tokens to buyer's wallet. Trade complete.</text>
+
+                <defs>
+                  <marker id="arrowOrange3" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                    <path d="M0,0 L8,4 L0,8 Z" fill="#f7970a"/>
+                  </marker>
+                </defs>
+              </svg>
+            </div>
+
+            <h3>How Buy Orders Work</h3>
+            <p>When you want to buy USDT or USDC with fiat currency:</p>
+            <ol class="learn-steps">
+              <li>Create a buy order using the <code>/buy</code> command. The bot wizard asks for the token, amount, currency, network, payment method, and premium.</li>
+              <li>Your order is published. A seller takes the order.</li>
+              <li>The seller deposits tokens into the smart contract via the Mini App (approve + processOrder). The tokens are now in escrow.</li>
+              <li>You (the buyer) send fiat payment using the agreed method and confirm with <code>/fiatsent</code>.</li>
+              <li>The seller verifies they received the fiat and releases with <code>/release</code>. The smart contract sends the tokens to your wallet address.</li>
+            </ol>
+
+            <div class="learn-svg-container">
+              <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" aria-label="Altcoins buy order flow diagram">
+                <rect width="700" height="420" rx="12" fill="rgb(20, 21, 21)"/>
+                <text x="350" y="32" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="16" font-weight="700">BUY ORDER FLOW (USDT/USDC)</text>
+
+                <rect x="20" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="95" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">1. Buyer creates</text>
+                <text x="95" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">order with /buy</text>
+
+                <line x1="170" y1="80" x2="195" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange4)"/>
+
+                <rect x="195" y="55" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="76" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">2. Seller takes</text>
+                <text x="270" y="93" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">the order</text>
+
+                <line x1="345" y1="80" x2="370" y2="80" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange4)"/>
+
+                <rect x="370" y="55" width="160" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="450" y="72" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">3. Seller deposits</text>
+                <text x="450" y="88" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">tokens to escrow</text>
+                <text x="450" y="101" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="10">(via Mini App)</text>
+
+                <line x1="530" y1="105" x2="530" y2="140" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange4)"/>
+
+                <rect x="370" y="140" width="160" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="450" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">4. Buyer sends fiat</text>
+                <text x="450" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">confirms /fiatsent</text>
+
+                <line x1="370" y1="165" x2="345" y2="165" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange4)"/>
+
+                <rect x="195" y="140" width="150" height="50" rx="8" fill="none" stroke="#f7970a" stroke-width="1.5"/>
+                <text x="270" y="161" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11" font-weight="600">5. Seller releases</text>
+                <text x="270" y="178" text-anchor="middle" fill="#faf6f6" font-family="Anybody, sans-serif" font-size="11">with /release</text>
+
+                <line x1="270" y1="190" x2="270" y2="220" stroke="#f7970a" stroke-width="1.5" marker-end="url(#arrowOrange4)"/>
+
+                <rect x="95" y="220" width="505" height="40" rx="8" fill="rgba(247,151,10,0.12)" stroke="#f7970a" stroke-width="1"/>
+                <text x="347" y="245" text-anchor="middle" fill="#f7970a" font-family="Anybody, sans-serif" font-size="12" font-weight="700">Tokens sent to buyer's wallet. Trade complete.</text>
+
+                <defs>
+                  <marker id="arrowOrange4" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto">
+                    <path d="M0,0 L8,4 L0,8 Z" fill="#f7970a"/>
+                  </marker>
+                </defs>
+              </svg>
+            </div>
+
+            <h3>Supported Networks</h3>
+            <table class="learn-table">
+              <thead>
+                <tr>
+                  <th>Network</th>
+                  <th>Tokens</th>
+                  <th>Wallet</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Polygon</td>
+                  <td>USDT, USDC</td>
+                  <td>MetaMask, WalletConnect</td>
+                </tr>
+                <tr>
+                  <td>Tron</td>
+                  <td>USDT, USDC</td>
+                  <td>TronLink</td>
+                </tr>
+                <tr>
+                  <td>Ethereum</td>
+                  <td>USDT, USDC</td>
+                  <td>MetaMask, WalletConnect</td>
+                </tr>
+                <tr>
+                  <td>Arbitrum</td>
+                  <td>USDT, USDC</td>
+                  <td>MetaMask, WalletConnect</td>
+                </tr>
+                <tr>
+                  <td>Optimism</td>
+                  <td>USDT, USDC</td>
+                  <td>MetaMask, WalletConnect</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <h3>Compatible Wallets</h3>
+            <ul>
+              <li><strong>MetaMask</strong> - For all EVM-compatible chains (Polygon, Ethereum, Arbitrum, Optimism)</li>
+              <li><strong>TronLink</strong> - For the Tron network</li>
+              <li><strong>WalletConnect-compatible wallets</strong> - Any wallet supporting WalletConnect protocol on EVM chains</li>
+            </ul>
+
+            <h3>Gas Fees</h3>
+            <p>When trading altcoins, you need to pay network gas fees for on-chain transactions. These fees vary by network:</p>
+            <ul>
+              <li><strong>Polygon, Arbitrum, Optimism</strong> - Very low gas fees (fractions of a cent)</li>
+              <li><strong>Tron</strong> - Low gas fees, paid in TRX</li>
+              <li><strong>Ethereum</strong> - Higher gas fees, varies with network congestion</li>
+            </ul>
+
+            <div class="learn-warning">
+              <strong>Tip:</strong> Make sure you have enough native tokens (MATIC, TRX, ETH, etc.) in your wallet to cover gas fees before starting a trade.
+            </div>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+          <hr class="learn-divider">
+
+          <!-- FAQ -->
+          <section id="faq" class="learn-section">
+            <h2>Frequently Asked Questions</h2>
+
+            <div class="learn-accordion">
+              <details>
+                <summary>What is DigitalP2P?</summary>
+                <div class="accordion-content">
+                  <p>DigitalP2P is a peer-to-peer cryptocurrency exchange bot on Telegram. It lets you buy and sell BTC (via Lightning Network) and USDT/USDC (via smart contracts on multiple blockchains) directly with other people using your local fiat currency. No KYC or personal data is required.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How do I get started?</summary>
+                <div class="accordion-content">
+                  <p>Open Telegram and search for <a href="https://t.me/DigitalP2PBot" class="resource_link" target="_blank" rel="noopener noreferrer">@DigitalP2PBot</a>. Send the <code>/start</code> command to initialize the bot. Then use <code>/buy</code> to buy crypto or <code>/sell</code> to sell crypto. The bot will guide you through each step with an interactive wizard.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>What is the difference between Lightning and USDT trading?</summary>
+                <div class="accordion-content">
+                  <table class="learn-faq-table">
+                    <thead>
+                      <tr>
+                        <th>Feature</th>
+                        <th>Lightning</th>
+                        <th>USDT/USDC</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Asset</td>
+                        <td>BTC (sats)</td>
+                        <td>USDT, USDC</td>
+                      </tr>
+                      <tr>
+                        <td>Escrow</td>
+                        <td>Hold invoices</td>
+                        <td>Smart contract</td>
+                      </tr>
+                      <tr>
+                        <td>Settlement</td>
+                        <td>Instant (Lightning)</td>
+                        <td>On-chain (varies by network)</td>
+                      </tr>
+                      <tr>
+                        <td>Wallet</td>
+                        <td>Lightning wallet (BOLT11)</td>
+                        <td>MetaMask, TronLink, WalletConnect</td>
+                      </tr>
+                      <tr>
+                        <td>Gas fees</td>
+                        <td>None (included in LN fee)</td>
+                        <td>Network gas fees apply</td>
+                      </tr>
+                      <tr>
+                        <td>Price volatility</td>
+                        <td>BTC price fluctuates</td>
+                        <td>Stablecoins pegged to USD</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+              </details>
+
+              <details>
+                <summary>How do I choose which protocol?</summary>
+                <div class="accordion-content">
+                  <p>Choose <strong>Lightning</strong> if you want to accumulate or spend Bitcoin (sats) and prefer instant settlement with no gas fees. Choose <strong>USDT/USDC</strong> if you want price stability (pegged to USD) and prefer trading on a specific blockchain network. Both options are available in the bot wizard when creating an order.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>What are the fees?</summary>
+                <div class="accordion-content">
+                  <p>DigitalP2P charges a small fee on completed trades. The exact fee is shown before you confirm the order. For altcoin trades, you also pay network gas fees for on-chain transactions (these go to the blockchain network, not DigitalP2P).</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How long does a trade take?</summary>
+                <div class="accordion-content">
+                  <p>Most trades complete within 15 to 45 minutes, depending on how quickly both parties act. Lightning settlements are instant once the seller releases. Altcoin settlements depend on the blockchain network confirmation time, typically a few seconds to a few minutes.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>What if the other party does not respond?</summary>
+                <div class="accordion-content">
+                  <p>Orders have a configurable expiration window. If the counterparty does not act within the allowed time, you can cancel the order. If funds are already locked in escrow, you can open a dispute with <code>/dispute</code> and an admin will help resolve the situation.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How do disputes work?</summary>
+                <div class="accordion-content">
+                  <p>Either party can open a dispute by running <code>/dispute</code>. An admin is assigned to the case, and both parties receive a unique 3-digit token (between 100 and 999) to verify their identity with the admin. The admin reviews the evidence and decides to either settle the trade (deliver crypto to the buyer) or cancel it (refund the seller). Disputes are typically resolved within 24 hours.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Can I cancel an order?</summary>
+                <div class="accordion-content">
+                  <p>Yes. If no funds are locked yet, you can cancel immediately with <code>/cancel</code>. If funds are already in escrow (hold invoice paid or tokens deposited), cancellation requires cooperation from both parties. One party initiates the cancel, and the other must confirm. If the other party does not agree, you may need to open a dispute.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Is KYC required?</summary>
+                <div class="accordion-content">
+                  <p>No. DigitalP2P does not require any personal information, ID verification, or KYC process. You only need a Telegram account and a compatible cryptocurrency wallet. Your privacy is a core principle of the platform.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>What payment methods are accepted?</summary>
+                <div class="accordion-content">
+                  <p>DigitalP2P supports any fiat payment method that both parties agree on. Common methods include bank transfers, mobile payments (Nequi, Mercado Pago, Zinli, etc.), and cash deposits. The payment method is specified when creating the order, and the counterparty can see it before taking the order.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How is my privacy protected?</summary>
+                <div class="accordion-content">
+                  <p>DigitalP2P does not collect personal data. The bot does not store your real name, address, or government ID. Communication happens through Telegram, and wallet addresses are the only on-chain identifiers. For Lightning trades, the payment is routed through the Lightning Network, adding an extra layer of privacy.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>What happens if I lose access to my wallet?</summary>
+                <div class="accordion-content">
+                  <p>DigitalP2P cannot recover wallet funds. If you lose access to your Lightning wallet or blockchain wallet, any funds in those wallets are lost. Always back up your wallet seed phrase or recovery information. For active trades, if you lose access mid-trade, contact an admin via <code>/dispute</code> to explain the situation.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>Are there trading limits?</summary>
+                <div class="accordion-content">
+                  <p>DigitalP2P has flexible order amounts. When creating an order, you specify the amount in fiat or crypto. There are minimum amounts to prevent spam and ensure viable trades. There is no hard maximum, but very large amounts may have limited counterparties. The bot will inform you of any limits during order creation.</p>
+                </div>
+              </details>
+
+              <details>
+                <summary>How is my reputation calculated?</summary>
+                <div class="accordion-content">
+                  <p>Your reputation is built from your completed trades. The bot tracks the number of successful trades, total volume traded, and dispute history. Other users can see your reputation when deciding whether to trade with you. Building a good track record through successful trades increases trust in the community.</p>
+                </div>
+              </details>
+            </div>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+          <hr class="learn-divider">
+
+          <!-- COMMANDS -->
+          <section id="commands" class="learn-section">
+            <h2>Bot Commands Reference</h2>
+            <p>All commands are used within the <a href="https://t.me/DigitalP2PBot" class="resource_link" target="_blank" rel="noopener noreferrer">@DigitalP2PBot</a> Telegram chat.</p>
+
+            <table class="learn-table">
+              <thead>
+                <tr>
+                  <th>Command</th>
+                  <th>Description</th>
+                  <th>Who</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><code>/start</code></td>
+                  <td>Initialize the bot and set up your account</td>
+                  <td>Everyone</td>
+                </tr>
+                <tr>
+                  <td><code>/buy</code></td>
+                  <td>Create a buy order. The wizard guides you through choosing the protocol, amount, currency, payment method, and premium.</td>
+                  <td>Buyer</td>
+                </tr>
+                <tr>
+                  <td><code>/sell</code></td>
+                  <td>Create a sell order. Same wizard flow as /buy but for selling crypto.</td>
+                  <td>Seller</td>
+                </tr>
+                <tr>
+                  <td><code>/addinvoice</code></td>
+                  <td>Submit a Lightning invoice to receive sats. Used in Lightning trades by the buyer.</td>
+                  <td>Buyer (Lightning)</td>
+                </tr>
+                <tr>
+                  <td><code>/fiatsent</code></td>
+                  <td>Notify that fiat payment has been sent. This alerts the seller to check for the payment.</td>
+                  <td>Buyer</td>
+                </tr>
+                <tr>
+                  <td><code>/release</code></td>
+                  <td>Release the escrowed funds to the buyer. Confirms that fiat was received.</td>
+                  <td>Seller</td>
+                </tr>
+                <tr>
+                  <td><code>/cancel</code></td>
+                  <td>Cancel an active order. Immediate if no escrow, cooperative if funds are locked.</td>
+                  <td>Both</td>
+                </tr>
+                <tr>
+                  <td><code>/dispute</code></td>
+                  <td>Open a dispute on an active order. An admin will be assigned to resolve the issue.</td>
+                  <td>Both</td>
+                </tr>
+                <tr>
+                  <td><code>/settings</code></td>
+                  <td>Configure your preferences: default currency, payment methods, and notification settings.</td>
+                  <td>Everyone</td>
+                </tr>
+                <tr>
+                  <td><code>/info</code></td>
+                  <td>View bot information, your trade statistics, reputation, and current order status.</td>
+                  <td>Everyone</td>
+                </tr>
+              </tbody>
+            </table>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+          <hr class="learn-divider">
+
+          <!-- SAFETY -->
+          <section id="safety" class="learn-section">
+            <h2>Safe Trades Guide</h2>
+            <p>Peer-to-peer trading relies on trust between parties. Follow these guidelines to protect yourself and have successful trades.</p>
+
+            <h3>Scam Prevention Tips</h3>
+            <ul class="learn-checklist">
+              <li>Always trade within the bot. Never move the conversation to a private chat or another platform. All trade actions must happen through the official commands.</li>
+              <li>Verify the fiat payment has fully arrived in your account before releasing crypto. Do not rely on screenshots or payment confirmations that have not cleared.</li>
+              <li>Check the counterparty's reputation before accepting a trade. Users with more completed trades and no disputes are generally safer.</li>
+              <li>Use payment methods you are familiar with. If you do not understand how a payment method works, do not use it for trading.</li>
+              <li>Never share your wallet seed phrase, private keys, or passwords with anyone, including dispute resolvers.</li>
+              <li>Start with smaller amounts until you build trust with the platform and common trading partners.</li>
+            </ul>
+
+            <h3>Red Flags to Watch For</h3>
+            <ul class="learn-danger-list">
+              <li>The counterparty asks you to release before you have confirmed receipt of fiat. Never release without verifying payment.</li>
+              <li>Someone asks you to communicate outside of the bot or send funds to a different address than agreed.</li>
+              <li>Pressure to act quickly or threats. Legitimate traders will give you reasonable time to verify payments.</li>
+              <li>Payment receipts that look edited or manipulated. Always verify in your own bank or payment app.</li>
+              <li>A user with no trade history wanting to do a very large trade immediately. This can indicate fraudulent intent.</li>
+              <li>Someone claims to be an admin and asks for your dispute token. Admins will contact you through the official dispute process only.</li>
+            </ul>
+
+            <h3>Account Triangulation Warning</h3>
+            <div class="learn-warning">
+              <strong>What is account triangulation?</strong> This occurs when a scammer uses stolen payment credentials to send you fiat. They buy crypto from you using someone else's bank account. Later, the real account owner disputes the payment and your bank reverses it, but you have already released the crypto. To protect yourself: be cautious of new accounts making large trades, verify that the payment name matches the Telegram username when possible, and report suspicious activity immediately.
+            </div>
+
+            <h3>Communication Best Practices</h3>
+            <ul>
+              <li>Keep all trade communication within the Telegram bot conversation. This creates a record in case of disputes.</li>
+              <li>Be polite and professional. Good communication helps trades go smoothly.</li>
+              <li>Respond promptly when you are in an active trade. Delays cause unnecessary stress for the counterparty.</li>
+              <li>If you encounter any issue, communicate it to the counterparty before opening a dispute. Many problems can be resolved with clear communication.</li>
+              <li>If a dispute is opened, cooperate with the admin and provide all requested evidence truthfully.</li>
+            </ul>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+          <hr class="learn-divider">
+
+          <!-- CONTRIBUTE -->
+          <section id="contribute" class="learn-section">
+            <h2>How to Contribute</h2>
+            <p>DigitalP2P is an open-source project. There are many ways to contribute and help the community grow.</p>
+
+            <h3>Translation Contributions</h3>
+            <p>Help make DigitalP2P accessible to more people by contributing translations. The bot and documentation are available in multiple languages, and new translations are always welcome. Visit the <a href="https://github.com/DigitalP2PBot" class="resource_link" target="_blank" rel="noopener noreferrer">GitHub organization</a> to find translation files and submit pull requests.</p>
+
+            <h3>Bug Reports</h3>
+            <p>Found a bug? Report it on <a href="https://github.com/DigitalP2PBot" class="resource_link" target="_blank" rel="noopener noreferrer">GitHub</a>. Please include a clear description of the issue, steps to reproduce it, and any relevant screenshots or error messages. Good bug reports help improve the platform for everyone.</p>
+
+            <h3>Feature Proposals</h3>
+            <p>Have an idea for a new feature? Open an issue on GitHub with the "feature request" label. Describe the feature, explain why it would be useful, and how it might work. The community and maintainers review proposals regularly.</p>
+
+            <h3>Community Participation</h3>
+            <ul>
+              <li>Join the community chat: <a href="https://t.me/DigitalP2PChat" class="resource_link" target="_blank" rel="noopener noreferrer">@DigitalP2PChat</a></li>
+              <li>Follow updates on X: <a href="https://x.com/Digital_P2P" class="resource_link" target="_blank" rel="noopener noreferrer">@Digital_P2P</a></li>
+              <li>Trade on the orders channel: <a href="https://t.me/digitalp2porders" class="resource_link" target="_blank" rel="noopener noreferrer">@digitalp2porders</a></li>
+              <li>Browse the source code: <a href="https://github.com/DigitalP2PBot" class="resource_link" target="_blank" rel="noopener noreferrer">github.com/DigitalP2PBot</a></li>
+            </ul>
+
+            <a href="#" class="learn-back-top">Back to top</a>
+          </section>
+
+        </main>
+    </div>
+
+    <footer class="footer">
+      <div class="footer-container">
+        &copy; 2025 @Digital_p2p. All rights reserved.
+        <a href="./disclaimer.html" class="footer_link">Disclaimer</a>
+      </div>
+    </footer>
+</body>
+</html>
